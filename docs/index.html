@@ -27,9 +27,9 @@
     </div>
 
     <div class="image-row">
-      <img src="images/flower-white.png" width="100">
-      <img src="images/bee.png" width="100">
-      <img src="images/flower-white.png" width="100">
+      <img src="images/flower-white.png" width="80">
+      <img src="images/bee.png" width="80">
+      <img src="images/flower-white.png" width="80">
     </div>
 
     <!-- PEQUENA INTRODUÇÃO -->
@@ -41,9 +41,9 @@
     <!-- PROJETOS -->
     <h2 class="section-title" id="projects">Projetos</h2>
     <div class="project-tags-list">
-      <button class="left selected">Todos</button>
-      <button>Acadêmicos</button>
-      <button class="right">Pessoais</button>
+      <button class="left selected" id="project-tag-all" onclick="loadProjectTags(projectTags.ALL)">Todos</button>
+      <button id="project-tag-academic" onclick="loadProjectTags(projectTags.ACADEMIC)">Acadêmicos</button>
+      <button class="right" id="project-tag-personal" onclick="loadProjectTags(projectTags.PERSONAL)">Pessoais</button>
     </div>
     <div class="projects" id="projects-section"></div>
 

@@ -7,6 +7,12 @@ const closeDialogButton = document.getElementById("close-dialog-button");
 const projectsSection = document.getElementById("projects-section");
 
 var selectedLanguage = "pt-br";
+const projectTags = {
+  ALL: 0,
+  ACADEMIC: 1,
+  PERSONAL: 2,
+}
+var selectedProjectTag = projectTags.ALL;
 
 var projects = [
   {
@@ -15,6 +21,7 @@ var projects = [
     description:
       "Aplicação web para certificação de conhecimento na metodologia Scrum como Projeto de ABP (Aprendizado Baseado em Projetos) do 1° semestre da Fatec.",
     tags: ["Acadêmico", "ABP", "Faculdade"],
+    mainTag: projectTags.ACADEMIC,
     longDescription: `Sprint Master foi um projeto do primeiro semestre da faculdade. Stack: Node.js, HTML, CSS, JavaScript e PostgreSQL.
         <br>Participei como Product Owner e desenvolvedora front e backend.<br>
     `,
@@ -29,10 +36,24 @@ var projects = [
         Stack: <ul><li>Godot</li><li>GDScript</li><li>BeepBox</li><li>Clip Studio Paint</li><li>Obsidian</li></ul>
         <br>Participei como Product Owner, Scrum Master, game designer, desenvolvedora de mecânicas, programadora, música, artista 2D e 3D.<br>
     `,
-    addScreenshots: ["images/narvana-screenshot.png"],
+    addScreenshots: ["images/narvana-screenshot.png", "images/narvana-screenshot2.png"],
     links: {github: "https://github.com/HeyLavenderBee/Narvana", deploy: "https://pirarucu-games.itch.io/narvana"},
     tags: ["Acadêmico", "TCC", "Jogo"],
+    mainTag: projectTags.ACADEMIC,
     date: "dez/2025",
+  },
+  {
+    name: "PikPik Likes TV!",
+    img: "images/pikpik-cover.png",
+    description: "Jogo para competição global desenvolvido em 4 dias.",
+    longDescription: `Jogo desenvolvido para competição global, com diversos minigames para se desafiar.<br>
+    Desenvolvi a arte, interfaces e música para o jogo. <br>Stack: Godot, GDScript, BeepBox, Clip Studio Paint.
+    `,
+    links: {deploy: "https://sharkhivestudios.itch.io/pikpik-likes-tv"},
+    addScreenshots: ["images/pikpik-screenshot1.png","images/pikpik-screenshot2.png"],
+    tags: ["Pessoal", "Competição", "Jogo"],
+    mainTag: projectTags.PERSONAL,
+    date: "ago/2026",
   },
   {
     name: "Crud Mundo",
@@ -43,42 +64,36 @@ var projects = [
         A aplicação mobile foi desenvolvida com React Native dentro do Expo GO e com banco de dados no Supabase.<br>
         Em ambas as aplicações é possível adicionar, editar, deletar e visualizar países e cidades.<br>
         Desenvolvi todos os aspectos de ambas as aplicações, como era um projeto individual.<br>
-        Link para o projeto: <a href="https://github.com/HeyLavenderBee/crud-mundok">https://github.com/HeyLavenderBee/crud-mundo</a>.
     `,
-    addScreenshots: ["images/crud-mundo-screenshot1.png","images/crud-mundo-screenshot1.png"],
+    addScreenshots: ["images/crud-mundo-screenshot1.png"],
+    links: {github: "https://github.com/HeyLavenderBee/crud-mundo"},
     tags: ["Acadêmico", "Web", "Mobile"],
+    mainTag: projectTags.ACADEMIC,
     date: "nov/2025",
-  },
-  {
-    name: "PikPik Likes TV!",
-    img: "images/pikpik-cover.png",
-    description: "Jogo para competição global desenvolvido em 4 dias.",
-    longDescription: `Projeto de jogo para TCC do curso técnico em Desenvolvimento de Sistemas. Stack: Godot, GDScript, BeepBox, Clip Studio Paint, Obsidian.
-        <br>Desenvolvi todas as partes e aspectos do jogo, como a arte, programação, música, efeitos sonoros, etc.<br>
-    `,
-    links: {deploy: "https://sharkhivestudios.itch.io/pikpik-likes-tv"},
-    addScreenshots: ["images/pikpik-screenshot1.png","images/pikpik-screenshot2.png"],
-    tags: ["Pessoal", "Competição", "Jogo"],
-    date: "ago/2026",
   },
   {
     name: "Santa Duck",
     img: "images/santa-duck.png",
     description: "Projeto de jogo para competição global.",
-    longDescription: `Projeto de jogo para TCC do curso técnico em Desenvolvimento de Sistemas. Stack: Godot, GDScript, BeepBox, Clip Studio Paint, Obsidian.
-        <br>Desenvolvi todas as partes e aspectos do jogo, como a arte, programação, música, efeitos sonoros, etc.<br>
+    longDescription: `Jogo desenvolvido para competição global. Projeto de jogo para TCC do curso técnico em Desenvolvimento de Sistemas.<br>
+    Stack: Godot, GDScript, BeepBox, Clip Studio Paint, Obsidian.
+        <br>Como participei individualmente, desenvolvi todas as partes e aspectos do jogo e planejamento.<br>
     `,
     links: {deploy: "https://heylavenderbee.itch.io/santa-duck"},
     addScreenshots: ["images/santa-duck-screenshot1.png","images/santa-duck-screenshot2.png"],
     tags: ["Pessoal", "Competição", "Jogo"],
+    mainTag: projectTags.PERSONAL,
     date: "dez/2024",
   },
 ];
 
-function loadProjects() {
+function loadProjects(tag) {
   let projectsHtml = ``;
   let index = 0;
   for (let project of projects) {
+    if(tag != projectTags.ALL && project.mainTag != tag){
+      continue;
+    }
     let htmlTags = ``;
     for (let tag of project.tags) {
       htmlTags += `<button class="tag">${tag}</button>`;
@@ -103,10 +118,34 @@ function loadProjects() {
   }
 
   projectsSection.innerHTML = projectsHtml;
-  console.log("oie");
 }
 
-loadProjects();
+function loadProjectTags(id){
+  switch(id){
+    case projectTags.ALL:
+      selectedProjectTag = projectTags.ALL;
+      document.getElementById("project-tag-all").className = "left selected";
+      document.getElementById("project-tag-academic").className = "";
+      document.getElementById("project-tag-personal").className = "right";
+      loadProjects(projectTags.ALL);
+      break;
+    case projectTags.ACADEMIC:
+      selectedProjectTag = projectTags.ACADEMIC;
+      document.getElementById("project-tag-all").className = "left";
+      document.getElementById("project-tag-academic").className = "selected";
+      document.getElementById("project-tag-personal").className = "right";
+      loadProjects(projectTags.ACADEMIC);
+      break;
+    case projectTags.PERSONAL:
+      selectedProjectTag = projectTags.PERSONAL;
+      document.getElementById("project-tag-all").className = "left";
+      document.getElementById("project-tag-academic").className = "";
+      document.getElementById("project-tag-personal").className = "right selected";
+      loadProjects(projectTags.PERSONAL);
+    default:
+      console.log("Este id de project tag não existe.");
+  }
+}
 
 function openProjectDialog(index) {
   projectinfoDialog.showModal();
@@ -115,25 +154,25 @@ function openProjectDialog(index) {
   if(projects[index].addScreenshots){
     screenshots += `<h3>Fotos adicionais</h3>`;
     screenshots += `<div class="project-screenshots">`;
-    // screenshots += `<button> < </button>`;
     let i = 0;
     for (let img of projects[index].addScreenshots){
       screenshots += `<a id="screenshot${index}" onClick="openScreenshotViewDialog(${index}, ${i})"><img class="project-screenshot" src="${img}"></a>`;
       i++;
     }
-    // screenshots += `<button> > </button>`;
     screenshots += `</div>`;
   }
 
   let links = ``;
   if(projects[index].links){
     for(let link in projects[index].links){
+      links += `<div class="project-dialog-links">`;
       if(link == "github"){
-        links += `<br>Link do GitHub: <a class="project-link" href="${projects[index].links.github}">${projects[index].links.github}</a>`;
+        links += `<br><div>Link do GitHub: <a class="project-link" href="${projects[index].links.github}">${projects[index].links.github}</a></div>`;
       }
       if(link == "deploy"){
-        links += `<br>Link de deploy: <a class="project-link" href="${projects[index].links.deploy}">${projects[index].links.deploy}</a>`;
+        links += `<br><div>Link de deploy: <a class="project-link" href="${projects[index].links.deploy}">${projects[index].links.deploy}</a></div>`;
       }
+      links += `</div>`;
     }
   }
 
@@ -181,6 +220,8 @@ function changeSelectedLanguage() {
     selectedLanguage = "pt-br";
   }
 }
+
+loadProjects(projectTags.ALL);
 
 // languages.addEventListener("click", changeSelectedLanguage);
 

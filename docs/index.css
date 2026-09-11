@@ -260,6 +260,10 @@ button{
     color: var(--special-text-color);
 }
 
+.project-info-dialog[open] .project-dialog-links{
+    /* max-width: 300px; */
+}
+
 .project-dialog-cover{
     display: flex;
     gap: 2rem;
@@ -430,6 +434,27 @@ button{
     height: 10rem;
 }
 
+/* === SCROLL BAR === */
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #4f217773;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #897dc4c4;
+  border-radius: 0.5rem;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #ae6bd4d7;
+}
 
 /* === RESPONSIVO === */
 
