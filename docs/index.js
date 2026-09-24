@@ -99,7 +99,7 @@ function loadProjects(tag) {
       htmlTags += `<button class="tag">${tag}</button>`;
     }
     let htmlContent = `
-            <div class="project-card" id="${"project"+index}">
+            <div class="project-card" id="${"project"+index}" onclick="openProjectDialog(${index})">
                 <img class="project-img" src="${project.img}" />
                 <div class="project-text">
                     <h4>${project.name}</h4>

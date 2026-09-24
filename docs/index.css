@@ -75,20 +75,22 @@ button{
 }
 
 .profile-image{
-    width: 200px;
-    height: 200px;
+    width: 230px;
+    height: 230px;
     border-radius: 100%;
     background-color: rgb(123, 52, 170);
     margin-top: 2rem;
-    /* box-shadow: 0 0 5rem #741077; */
+    box-shadow: 0 0 8cqb #741077;
 }
 
 .profile-name{
+    font-size: 2.5rem;
     margin-bottom: 0.4rem;
 }
 
 .role-label{
-    margin-top: 0;
+    font-size: 1.2rem;
+    margin-top: 0.15rem;
     color: var(--special-text-color);
 }
 
@@ -98,6 +100,17 @@ button{
 
 .social-link{
     font-weight: 700;
+    transition: all 0.4s;
+}
+
+.social-link:hover{
+    color: #f7a2f4;
+    font-size: 1.1rem;
+}
+
+.knowledge-container{
+    display: flex;
+    flex-direction: row;
 }
 
 .image-row{
@@ -112,6 +125,13 @@ button{
     margin-bottom: 0;
 }
 
+.knowledge-title{
+    text-align: center;
+    font-size: 2.4rem;
+    margin: 0;
+    margin-top: 2rem;
+}
+
 .small-space{
     height: 2rem;
 }
@@ -120,7 +140,7 @@ button{
     text-align: center;
     font-size: 2.4rem;
     margin: 2rem;
-    margin-top: 5rem;
+    margin-top: 4rem;
 }
 
 
@@ -180,6 +200,8 @@ button{
     width: 23rem;
     /* padding: 1rem; */
     background-color: var(--card-bg-color-hover);
+    box-shadow: 0 0 2.4rem 0 rgba(142, 102, 245, 0.337);
+    cursor: pointer;
 }
 
 .project-img{
@@ -295,6 +317,12 @@ button{
 .project-screenshot{
     height: 8rem;
     border-radius: 0.6rem;
+}
+
+.project-screenshot:hover{
+    height: 8.2rem;
+    cursor: pointer;
+    box-shadow: 0 0 2rem 0 rgba(26, 55, 186, 0.544);
 }
 
 #close-dialog-button{
