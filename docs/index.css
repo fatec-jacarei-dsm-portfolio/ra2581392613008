@@ -454,6 +454,13 @@ button{
     margin: 1rem 0 0 0;
 }
 
+.certificate-card:hover{
+    cursor: pointer;
+    height: 105px;
+    background-color: var(--card-bg-color-hover);
+    box-shadow: 0 0 2.4rem 0 rgba(150, 108, 255, 0.337);
+}
+
 .certificate-img{
     height: 3.5rem;
 }
