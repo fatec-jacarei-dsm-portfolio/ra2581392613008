@@ -18,6 +18,8 @@
 }
 
 body{
+    margin: 0;
+    padding: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -37,6 +39,7 @@ button{
     justify-content: center;
     flex-direction: row;
     margin: 1rem;
+    padding-top: 1rem;
 }
 
 .header .links{
@@ -301,6 +304,10 @@ button{
     border-radius: 0.8rem;
 }
 
+.project-dialog-subtitle{
+    margin-bottom: 0.45rem;
+}
+
 .project-screenshots{
     display: flex;
     align-items: center;
@@ -437,7 +444,7 @@ button{
     display: flex;
     align-items: center;
     width: 36rem;
-    height: 100px;
+    height: 7rem;
     background-color: var(--card-bg-color);
     padding: 0.3rem 1.6rem;
     border-radius: 1.25rem;
@@ -461,12 +468,37 @@ button{
     box-shadow: 0 0 2.4rem 0 rgba(150, 108, 255, 0.337);
 }
 
+.certificate-link{
+    text-decoration: none;
+}
+
 .certificate-img{
     height: 3.5rem;
 }
 
+.certificate-subtitle{
+    margin-top: -1rem;
+    margin-bottom: 2rem;
+    color: var(--special-text-color);
+}
+
 .footer{
-    height: 10rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    height: 4rem;
+    margin-top: 5rem;
+    padding: 0.4rem;
+    bottom: 0;
+    background-color: #2d0f3a;
+    box-shadow: 0 -0.5rem 2rem #19041faf;
+}
+
+.footer p{
+    color: rgb(154, 127, 201);
+    margin: 0.4rem;
 }
 
 /* === SCROLL BAR === */
@@ -507,6 +539,7 @@ button{
 
     .certificate-card{
         width: 27rem;
+        height: 9rem;
     }
 }
 
@@ -521,6 +554,7 @@ button{
 
     .certificate-card{
         width: 35rem;
+        height: 7rem;
     }
 }
 
@@ -536,6 +570,7 @@ button{
 
     .certificate-card{
         width: 33.2rem;
+        height: 7rem;
     }
 
     .schools{
@@ -584,6 +619,11 @@ button{
     }
 
     .certificate-card{
-        width: 30rem;
+        width: 28rem;
+        height: 9rem;
+    }
+
+    .school-card{
+        width: 28rem;
     }
 }

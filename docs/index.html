@@ -18,31 +18,41 @@
         <a id="en-button">EN</a>
       </div> -->
     </div>
-    <img class="profile-image" src="images/profile-photo-1-1.jpg">
+    <img class="profile-image" src="images/profile-photo-1-1.jpg" />
     <h1 class="profile-name">Júlia Rodrigues</h1>
     <h4 class="role-label">Desenvolvedora Full Stack</h4>
     <div class="social-links-row">
-      <a class="social-link" href="https://www.linkedin.com/in/juliarodrigues3141/">LinkedIn</a>
+      <a
+        class="social-link"
+        href="https://www.linkedin.com/in/juliarodrigues3141/"
+        >LinkedIn</a
+      >
       <a class="social-link" href="https://github.com/HeyLavenderBee">GitHub</a>
     </div>
 
     <div class="image-row">
-      <img src="images/flower-white.png" width="80">
-      <img src="images/bee.png" width="80">
-      <img src="images/flower-white.png" width="80">
+      <img src="images/flower-white.png" width="80" />
+      <img src="images/bee.png" width="80" />
+      <img src="images/flower-white.png" width="80" />
     </div>
 
     <!-- PEQUENA INTRODUÇÃO -->
     <div class="small-space"></div>
     <p class="intro-text">Olá, mundo!</p>
-    <p class="intro-text">Eu comecei minha jornada na área de tecnologia aos 10 anos, com um programa de turtle com Python para desenhar espirais.<br>
-    Desde então, já conclui um técnico em Desenvolvimento de Sistemas e, hoje em dia, faço faculdade e meu sonho é trabalhar na área!</p>
-    <br>
-    <!-- interesse -->
-    <p class="intro-text">Tenho como objetivo profissional trabalhar como desenvolvedora
-      fullstack, contribuindo com códigos de front e backend, com alguma das minhas habilidades definidas abaixo.
+    <p class="intro-text">
+      Eu comecei minha jornada na área de tecnologia aos 10 anos, com um
+      programa de turtle com Python para desenhar espirais.<br />
+      Desde então, já conclui um técnico em Desenvolvimento de Sistemas e, hoje
+      em dia, faço faculdade e meu sonho é trabalhar na área!
     </p>
-    
+    <br />
+    <!-- interesse -->
+    <p class="intro-text">
+      Tenho como objetivo profissional trabalhar como desenvolvedora fullstack,
+      contribuindo com códigos de front e backend, com alguma das minhas
+      habilidades definidas abaixo.
+    </p>
+
     <!-- HABILIDADES -->
     <div class="small-space"></div>
     <h2 class="knowledge-title" id="knowledge">Habilidades</h2>
@@ -67,14 +77,30 @@
         <li>PostgreSQL</li>
       </ul>
     </div>
-    
 
     <!-- PROJETOS -->
     <h2 class="section-title" id="projects">Projetos</h2>
     <div class="project-tags-list">
-      <button class="left selected" id="project-tag-all" onclick="loadProjectTags(projectTags.ALL)">Todos</button>
-      <button id="project-tag-academic" onclick="loadProjectTags(projectTags.ACADEMIC)">Acadêmicos</button>
-      <button class="right" id="project-tag-personal" onclick="loadProjectTags(projectTags.PERSONAL)">Pessoais</button>
+      <button
+        class="left selected"
+        id="project-tag-all"
+        onclick="loadProjectTags(projectTags.ALL)"
+      >
+        Todos
+      </button>
+      <button
+        id="project-tag-academic"
+        onclick="loadProjectTags(projectTags.ACADEMIC)"
+      >
+        Acadêmicos
+      </button>
+      <button
+        class="right"
+        id="project-tag-personal"
+        onclick="loadProjectTags(projectTags.PERSONAL)"
+      >
+        Pessoais
+      </button>
     </div>
     <div class="projects" id="projects-section"></div>
 
@@ -87,7 +113,7 @@
         <p class="in-progress-label">Em andamento</p>
         <h3>Tecnólogo em Desenvolvimento de Software Multiplataforma</h3>
         <p class="school-place">FATEC Prof. Francisco de Moura</p>
-        02/2026 - 12/2028<br><br>
+        02/2026 - 12/2028<br /><br />
         <h4 class="stack-title">Principais aprendizados</h4>
         <ul>
           <li>JavaScript</li>
@@ -97,31 +123,35 @@
           <li>UML</li>
         </ul>
         <h4>Projetos relacionados</h4>
-        <div class="relation-project-container">
-          <div class="relation-project-card">Sprint Master</div>
+        <div class="relation-project-container" onclick="openProjectDialog(0)">
+          <div class="relation-project-card">
+            <p>Sprint Master</p>
+            <button class="see-more-button">Ver detalhes</button>
+          </div>
         </div>
       </div>
 
       <div class="school-card">
         <h3>Ténico em Desenvolvimento de Sistemas integrado ao Ensino Médio</h3>
         <p class="school-place">ETEC Ilza Nascimento Pintus</p>
-        02/2023 - 12/2025<br><br>
-        <h4 class="stack-title">O que aprendi</h4>
+        02/2023 - 12/2025<br /><br />
+        <h4 class="stack-title">Principais aprendizados</h4>
         <ul>
           <li>Python</li>
           <li>Java</li>
+          <li>C#</li>
           <li>MySQL</li>
-          <li>PHP</li>
+          <li>Desenvolvimento web</li>
         </ul>
         <h4>Projetos relacionados</h4>
         <div class="relation-project-container">
-          <div class="relation-project-card">
+          <div class="relation-project-card" onclick="openProjectDialog(1)">
             <p>Narvana</p>
             <button class="see-more-button">Ver detalhes</button>
           </div>
-          <div class="relation-project-card">
+          <div class="relation-project-card" onclick="openProjectDialog(3)">
             <p>Crud Mundo</p>
-            <button class="see-more-button" id="">Ver detalhes</button>
+            <button class="see-more-button">Ver detalhes</button>
           </div>
         </div>
       </div>
@@ -129,50 +159,80 @@
 
     <!-- CERTIFICADOS -->
     <h2 class="section-title" id="certificates">Cursos e Certificados</h2>
-    <p>Clique nos cards para ir ao link da certificação!</p><br>
+    <p class="certificate-subtitle">
+      Clique nos cards para ir ao link da certificação!
+    </p>
+    <br />
     <div class="certificates">
-      <a href="https://www.dio.me/certificate/7FHXCA1Y/share">
-        <div class="certificate-card" onclick="window.open('https://www.dio.me/certificate/7FHXCA1Y/share')">
-        <img class="certificate-img" src="images/dio-logo.png">
-        <div class="a">
-          <h5>Bradesco - Java Cloud Native | DIO</h5>
-          <p>Java, Banco de dados, Computação em Nuvem, Azure</p>
+      <a
+        class="certificate-link"
+        href="https://www.dio.me/certificate/7FHXCA1Y/share"
+      >
+        <div class="certificate-card">
+          <img class="certificate-img" src="images/dio-logo.png" />
+          <div class="a">
+            <h5>Bradesco - Java Cloud Native | DIO</h5>
+            <p>Java, Banco de dados, Computação em Nuvem, Azure</p>
+          </div>
         </div>
-      </div>
       </a>
-      
-      <div class="certificate-card" onclick="window.open('https://ticemtrilhas.org.br/certificate-validation?code=c7388df7-b581-475c-b66f-4beb683b2268')">
-        <img class="certificate-img" src="images/tic-em-trilhas.png">
-        <div class="a">
-          <h5>Introdução a Cloud | TIC em trilhas</h5>
-          <p>Computação em nuvem e DevOps</p>
-        </div>
-      </div>
-      <div class="certificate-card" onclick="window.open('https://cert.efset.org/en/abAFcJ')">
-        <img class="certificate-img" src="images/ef-set-logo.png">
-        <div class="a">
-          <h5>EF SET English Certificate C1 Advanced | EF SET</h5>
-          <p>Inglês avançado na fala, leitura e escrita.</p>
-        </div>
-      </div>
-      <div class="certificate-card" onclick="window.open('https://www.credly.com/badges/7d5fc410-8c82-48e1-b5ad-bd2481b9839b')">
-        <img class="certificate-img" src="images/cisco-logo.png">
-        <div class="a">
-          <h5>IT Essencials | Cisco</h5>
-          <p>Solução de problemas técnicos, Linux, Redes de Computadores.</p>
-        </div>
-      </div>
-      <div class="certificate-card" onclick="window.open('https://lms.ev.org.br/mpls/Web/Lms/Student/PrintCertificateDownload.ashx?uid=13306369&p=qesstbyEiL13ReFfsm7PmH%252fri%252f604JgQ')">
-        <img class="certificate-img" src="images/bradesco-logo.png">
-        <div class="a">
-          <h5>Microsoft Excel 2016 - Intermediário | Fundação Bradesco</h5>
-          <p>Microsoft Excel: tabelas, gráficos e funções.</p>
-        </div>
-      </div>
 
-      <div class="footer"></div>
+      <a
+        class="certificate-link"
+        href="https://ticemtrilhas.org.br/certificate-validation?code=c7388df7-b581-475c-b66f-4beb683b2268"
+      >
+        <div class="certificate-card">
+          <img class="certificate-img" src="images/tic-em-trilhas.png" />
+          <div class="a">
+            <h5>Introdução a Cloud | TIC em trilhas</h5>
+            <p>Computação em nuvem e DevOps</p>
+          </div>
+        </div>
+      </a>
+
+      <a class="certificate-link" href="https://cert.efset.org/en/abAFcJ">
+        <div class="certificate-card">
+          <img class="certificate-img" src="images/ef-set-logo.png" />
+          <div class="a">
+            <h5>EF SET English Certificate C1 Advanced | EF SET</h5>
+            <p>Inglês avançado na fala, leitura e escrita.</p>
+          </div>
+        </div>
+      </a>
+
+      <a
+        class="certificate-link"
+        href="https://www.credly.com/badges/7d5fc410-8c82-48e1-b5ad-bd2481b9839b"
+      >
+        <div class="certificate-card">
+          <img class="certificate-img" src="images/cisco-logo.png" />
+          <div class="a">
+            <h5>IT Essencials | Cisco</h5>
+            <p>Solução de problemas técnicos, Linux, Redes de Computadores.</p>
+          </div>
+        </div>
+      </a>
+
+      <a
+        class="certificate-link"
+        href="https://lms.ev.org.br/mpls/Web/Lms/Student/PrintCertificateDownload.ashx?uid=13306369&p=qesstbyEiL13ReFfsm7PmH%252fri%252f604JgQ"
+      >
+        <div class="certificate-card">
+          <img class="certificate-img" src="images/bradesco-logo.png" />
+          <div class="a">
+            <h5>Microsoft Excel 2016 - Intermediário | Fundação Bradesco</h5>
+            <p>Microsoft Excel: tabelas, gráficos e funções.</p>
+          </div>
+        </div>
+      </a>
     </div>
 
+    <!-- FOOTER -->
+    <div class="footer">
+      <img src="images/flower-white.png" width="30" />
+      <p>Artes e site desenvolvidos por: Júlia Rodrigues</p>
+      <img src="images/flower-white.png" width="30" />
+    </div>
     <script src="index.js"></script>
   </body>
 </html>

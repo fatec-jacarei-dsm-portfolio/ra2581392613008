@@ -22,10 +22,13 @@ var projects = [
       "Aplicação web para certificação de conhecimento na metodologia Scrum como Projeto de ABP (Aprendizado Baseado em Projetos) do 1° semestre da Fatec.",
     tags: ["Acadêmico", "ABP", "Faculdade"],
     mainTag: projectTags.ACADEMIC,
-    longDescription: `Sprint Master foi um projeto do primeiro semestre da faculdade. Stack: Node.js, HTML, CSS, JavaScript e PostgreSQL.
-        <br>Participei como Product Owner e desenvolvedora front e backend.<br>
+    longDescription: `Sprint Master foi um projeto do primeiro semestre da faculdade.
+      <h3 class="project-dialog-subtitle">Stack</h3>
+      Node.js, HTML, CSS, JavaScript e PostgreSQL.
+      <h3 class="project-dialog-subtitle">Contribuição pessoal</h3>
+      Participei como Product Owner e desenvolvedora front e backend.
     `,
-    links: {github: "https://github.com/TechFellasAbp/sprint-master"},
+    links: {github: "https://github.com/TechFellasAbp/sprint-master", deploy: "https://sprint-master.onrender.com/index.html"},
     date: "jun/2026",
   },
   {
@@ -33,8 +36,10 @@ var projects = [
     img: "images/narvana.png",
     description: "Projeto de jogo 3D como TCC.",
     longDescription: `Projeto de jogo para TCC do curso técnico em Desenvolvimento de Sistemas. <br>
-        Stack: <ul><li>Godot</li><li>GDScript</li><li>BeepBox</li><li>Clip Studio Paint</li><li>Obsidian</li></ul>
-        <br>Participei como Product Owner, Scrum Master, game designer, desenvolvedora de mecânicas, programadora, música, artista 2D e 3D.<br>
+      <h3 class="project-dialog-subtitle">Stack</h3>    
+      Godot, GDScript, BeepBox, Clip Studio Paint e Obsidian.
+      <h3 class="project-dialog-subtitle">Contribuição pessoal</h3>
+      Participei como Product Owner, Scrum Master, game designer, desenvolvedora de mecânicas, programadora, música, artista 2D e 3D.<br>
     `,
     addScreenshots: ["images/narvana-screenshot.png", "images/narvana-screenshot2.png"],
     links: {github: "https://github.com/HeyLavenderBee/Narvana", deploy: "https://pirarucu-games.itch.io/narvana"},
@@ -46,8 +51,11 @@ var projects = [
     name: "PikPik Likes TV!",
     img: "images/pikpik-cover.png",
     description: "Jogo para competição global desenvolvido em 4 dias.",
-    longDescription: `Jogo desenvolvido para competição global, com diversos minigames para se desafiar.<br>
-    Desenvolvi a arte, interfaces e música para o jogo. <br>Stack: Godot, GDScript, BeepBox, Clip Studio Paint.
+    longDescription: `Jogo desenvolvido para competição global, desenvolvido em apenas 4 dias. Possui diversos minigames para se desafiar.<br>
+    <h3 class="project-dialog-subtitle">Stack</h3>
+    Godot, GDScript, BeepBox e Clip Studio Paint.
+    <h3 class="project-dialog-subtitle">Contribuição pessoal</h3>
+    Desenvolvi a arte, sistemas de comerciais, UI e UX, músicas e efeitos sonoros para o jogo.
     `,
     links: {deploy: "https://sharkhivestudios.itch.io/pikpik-likes-tv"},
     addScreenshots: ["images/pikpik-screenshot1.png","images/pikpik-screenshot2.png"],
@@ -60,8 +68,10 @@ var projects = [
     img: "images/crud-mundo.png",
     description: "Sistema web e mobile com CRUD de países e cidades pelo mundo.",
     longDescription: `Crud Mundo é um projeto do curso técnico de desenvolver a mesma aplicação de duas formas: web e mobile<br>
-        A aplicação web foi desenvolvida com HTML, CSS, PHP e MySQL, com consumo de API externa para dar mais informações sobre os países.<br>
-        A aplicação mobile foi desenvolvida com React Native dentro do Expo GO e com banco de dados no Supabase.<br>
+        <h3 class="project-dialog-subtitle">Stack</h3>
+        <strong>Web</strong>: HTML, CSS, PHP e MySQL.<br>
+        <strong>Mobile</strong>: React Native dentro do Expo GO e Supabase.
+        <h3 class="project-dialog-subtitle">Contribuição pessoal</h3>
         Em ambas as aplicações é possível adicionar, editar, deletar e visualizar países e cidades.<br>
         Desenvolvi todos os aspectos de ambas as aplicações, como era um projeto individual.<br>
     `,
@@ -75,9 +85,11 @@ var projects = [
     name: "Santa Duck",
     img: "images/santa-duck.png",
     description: "Projeto de jogo para competição global.",
-    longDescription: `Jogo desenvolvido para competição global. Projeto de jogo para TCC do curso técnico em Desenvolvimento de Sistemas.<br>
-    Stack: Godot, GDScript, BeepBox, Clip Studio Paint, Obsidian.
-        <br>Como participei individualmente, desenvolvi todas as partes e aspectos do jogo e planejamento.<br>
+    longDescription: `Jogo desenvolvido para competição global, em 16 dias, com o tema "Gifts".<br>
+    <h3 class="project-dialog-subtitle">Stack</h3>
+    Godot, GDScript, BeepBox, Aseprite, Obsidian.
+    <h3 class="project-dialog-subtitle">Contribuição pessoal</h3>
+    Como participei individualmente, desenvolvi todas as partes e aspectos do jogo e planejamento.<br>
     `,
     links: {deploy: "https://heylavenderbee.itch.io/santa-duck"},
     addScreenshots: ["images/santa-duck-screenshot1.png","images/santa-duck-screenshot2.png"],
@@ -152,7 +164,7 @@ function openProjectDialog(index) {
 
   let screenshots = ``;
   if(projects[index].addScreenshots){
-    screenshots += `<h3>Fotos adicionais</h3>`;
+    screenshots += `<h3 class="project-dialog-subtitle">Fotos adicionais</h3>`;
     screenshots += `<div class="project-screenshots">`;
     let i = 0;
     for (let img of projects[index].addScreenshots){
