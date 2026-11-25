@@ -269,8 +269,7 @@ button{
     max-height: 90%;
     padding: 1.6rem;
     background-color: #1e0f2b;
-    /* border: 1px solid rgb(158, 221, 250); */
-    border: none;
+    border: 1px solid rgb(199, 89, 197);
     border-radius: 1rem;
     transition: all 1s;
     overscroll-behavior: contain;
@@ -283,10 +282,6 @@ button{
 
 .project-info-dialog[open] .project-link{
     color: var(--special-text-color);
-}
-
-.project-info-dialog[open] .project-dialog-links{
-    /* max-width: 300px; */
 }
 
 .project-dialog-cover{
@@ -333,12 +328,30 @@ button{
 }
 
 #close-dialog-button{
-    background-color: #3a2372;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    background-color: #79228a8a;
     color: white;
-    padding: 0.4rem;
-    border: none;
-    border-radius: 0.4rem;
+    padding: 0.6rem;
+    border: 1px solid rgb(199, 89, 197);
+    border-radius: 100%;
+    font-size: 1.1rem;
     margin-bottom: 0.8rem;
+    margin-left: auto;
+    right: 1rem;
+    margin-bottom: auto;
+    top: 1rem;
+    position: absolute;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+#close-dialog-button:hover{
+    background-color: #a634aa91;
+    transform: translateY(-3px);
 }
 
 .screenshot-view[open]{
@@ -346,12 +359,13 @@ button{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    width: 40rem;
-    height: 26rem;
-    padding: 0.5rem;
+    width: 80%;
+    height: 40%rem;
+    padding: 1.5rem;
     background-color: #1e1731;
     border: 1px solid rgb(158, 221, 250);
-    border-radius: 0.5rem;
+    border-radius: 1rem;
+    position: relative;
 }
 
 .screenshot-view[open]::backdrop{
@@ -361,7 +375,7 @@ button{
 
 .screenshot-view[open] img{
     width: 100%;
-    border-radius: 0.3rem;
+    border-radius: 0.6rem;
 }
 
 /* === FORMAÇÃO ACADÊMICA === */

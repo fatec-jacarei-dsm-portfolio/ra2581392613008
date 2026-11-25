@@ -1,4 +1,3 @@
-// const languages = document.getElementById("languages");
 const ptButton = document.getElementById("pt-br-button");
 const enButton = document.getElementById("en-button");
 const projectinfoDialog = document.getElementById("project-info-dialog");
@@ -15,6 +14,23 @@ const projectTags = {
 var selectedProjectTag = projectTags.ALL;
 
 var projects = [
+  {
+    name: "Greener",
+    img: "images/greener-home.png",
+    description:
+      "Aplicação web para analisar métricas serviços de empresas localizados em datacenters. Projeto em equipe do 2° semestre da Fatec.",
+    tags: ["Acadêmico", "ABP", "Faculdade"],
+    addScreenshots: ["images/greener-dashboard.png", "images/greener-comparison.png"],
+    mainTag: projectTags.ACADEMIC,
+    longDescription: `Greener é uma aplicação web que recebe, processa e mostra métricas de consumo e emissões de serviços de empresas localizados em datacenters. Foi um projeto de ABP (Aprendizado Baseado em Projetos) em equipe do 2° semestre da Fatec..
+      <h3 class="project-dialog-subtitle">Stack</h3>
+      React, Node.js, Docker, TypeScript e PostgreSQL.
+      <h3 class="project-dialog-subtitle">Contribuição pessoal</h3>
+      Participei como Scrum Master, designer e desenvolvedora backend.
+    `,
+    links: {github: "https://github.com/atmosabp/greener"},
+    date: "nov/2026",
+  },
   {
     name: "Sprint Master",
     img: "images/abp-1sem.png",
@@ -154,6 +170,7 @@ function loadProjectTags(id){
       document.getElementById("project-tag-academic").className = "";
       document.getElementById("project-tag-personal").className = "right selected";
       loadProjects(projectTags.PERSONAL);
+      break;
     default:
       console.log("Este id de project tag não existe.");
   }
@@ -189,7 +206,7 @@ function openProjectDialog(index) {
   }
 
   projectinfoDialog.innerHTML = `
-    <button id="close-dialog-button" onclick="closeProjectDialog()">Fechar</button>
+    <button id="close-dialog-button" onclick="closeProjectDialog()">x</button>
     <div class="project-dialog-cover">
       <img class="cover-image" src="${projects[index].img}" />
       <div>
@@ -211,7 +228,7 @@ function closeProjectDialog() {
 function openScreenshotViewDialog(projectIndex, imgIndex) {
   console.log(imgIndex);
   document.getElementById("screenshot-view").innerHTML = `
-    <button id="close-dialog-button" onclick="closeScreenshotViewDialog()">Fechar</button>
+    <button id="close-dialog-button" onclick="closeScreenshotViewDialog()">x</button>
     <img src="${projects[projectIndex].addScreenshots[imgIndex]}">
   `;
   document.getElementById("screenshot-view").showModal();
