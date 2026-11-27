@@ -22,11 +22,11 @@ var projects = [
     tags: ["Acadêmico", "ABP", "Faculdade"],
     addScreenshots: ["images/greener-dashboard.png", "images/greener-comparison.png"],
     mainTag: projectTags.ACADEMIC,
-    longDescription: `Greener é uma aplicação web que recebe, processa e mostra métricas de consumo e emissões de serviços de empresas localizados em datacenters. Foi um projeto de ABP (Aprendizado Baseado em Projetos) em equipe do 2° semestre da Fatec..
+    longDescription: `Greener é uma aplicação web que recebe, processa e mostra métricas de consumo e emissões de serviços de empresas localizados em datacenters. Foi um projeto de ABP (Aprendizado Baseado em Projetos) em equipe do 2° semestre da Fatec.
       <h3 class="project-dialog-subtitle">Stack</h3>
       React, Node.js, Docker, TypeScript e PostgreSQL.
       <h3 class="project-dialog-subtitle">Contribuição pessoal</h3>
-      Participei como Scrum Master, designer e desenvolvedora backend.
+      Participei como Scrum Master, DevOps (Docker e testes automatizados) e desenvolvedora backend.
     `,
     links: {github: "https://github.com/atmosabp/greener"},
     date: "nov/2026",
